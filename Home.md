@@ -6,6 +6,7 @@ The goal of this project is to implement Google Firebase authentication features
 ![](https://imgur.com/Ixl3LDe)
 ![](https://imgur.com/Ixl3LDe)
 ![login dialog modal preview](https://imgur.com/Ixl3LDe)
+[img]https://i.imgur.com/Ixl3LDe.png[/img]
 
 
 ## Project Details 
