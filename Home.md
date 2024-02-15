@@ -4,6 +4,9 @@ Welcome to the angular-firebase-authentication wiki!
 The goal of this project is to implement Google Firebase authentication features within an Angular application. This application enables users to seamlessly sign up or sign in using federated ID providers or third party services such as Google, Facebook, Twitter, GitHub, among others, as well as through traditional email and password authentication methods. By integrating Firebase authentication, the application ensures robust and secure user authentication, providing a seamless and convenient user experience.
 
 ![](https://imgur.com/Ixl3LDe)
+![](https://imgur.com/Ixl3LDe)
+![login dialog modal preview](https://imgur.com/Ixl3LDe)
+
 
 ## Project Details 
 ## Folder Structure
