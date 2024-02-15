@@ -5,7 +5,7 @@ The goal of this project is to implement Google Firebase authentication features
 
 ### Project Details 
 ## Folder Structure
-angular-firebase-authentication/
+`angular-firebase-authentication/
 │
 ├── e2e/                 # End-to-end tests
 │   └── src/             # Source files for end-to-end tests
@@ -36,7 +36,7 @@ angular-firebase-authentication/
 ├── tsconfig.app.json    # TypeScript configuration for the application
 ├── tsconfig.json        # TypeScript configuration
 ├── tsconfig.spec.json   # TypeScript configuration for tests
-└── tslint.json          # TSLint configuration
+└── tslint.json          # TSLint configuration`
 
 ## Angular CLI Version
 ## Angular Version
